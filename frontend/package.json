@@ -1,12 +1,17 @@
 {
   "name": "frontend",
   "private": true,
+   "homepage":"https://github.com/bishalchaurasia-cmd/my-react-app",
   "version": "0.0.0",
+  
   "type": "module",
   "scripts": {
+    
     "dev": "vite",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
     "typescript": "~6.0.2",
